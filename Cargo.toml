@@ -1,0 +1,13 @@
+[package]
+name = "tasks_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.38.0"
+jiff = "1.1.0"
+rodio = { version = "0.23.0", default-features = false, features = ["playback"] }
+
+[profile.release]
+strip = true
+lto = "thin"
