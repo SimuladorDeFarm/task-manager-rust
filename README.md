@@ -7,10 +7,15 @@ Microsoft To Do, pero sin Electron: un único binario que arranca al instante.
 Las tareas se guardan en **archivos Markdown de texto plano**, así que se pueden
 leer y editar a mano con cualquier editor.
 
+| Tema oscuro | Tema claro |
+|:-----------:|:----------:|
+| ![Tema oscuro](docs/capturas/tema-oscuro.png) | ![Tema claro](docs/capturas/tema-claro.png) |
+
 ## Estado
 
-MVP (fase 1): una lista de tareas del día con subtareas, completar con checkbox y
-persistencia en Markdown. Ver [PLAN.md](PLAN.md) para las siguientes fases.
+Lista de tareas del día con subtareas, edición, sonido al completar, fecha y hora
+con zona horaria en cada tarea, archivo de completadas y temas oscuro/claro
+animados. Ver [PLAN.md](PLAN.md) para las siguientes fases.
 
 ## Requisitos (Ubuntu / Debian)
 
@@ -115,7 +120,8 @@ La app reescribe el archivo al guardar: solo se conservan las líneas de tareas
 tasks_app/
 ├── Cargo.toml
 ├── PLAN.md          # hoja de ruta por fases
-├── assets/          # icono (y sonidos en fases siguientes)
+├── assets/          # icono de la app
+├── docs/capturas/   # capturas usadas en este README
 ├── ejemplos/        # datos de ejemplo en Markdown
 ├── scripts/         # install.sh / uninstall.sh
 └── src/
